@@ -37,3 +37,5 @@ Currently, default name and package name is `Nrevent`, means `Not Brevent`.
 但是，如果您改动代码，请换个名字，当然也不能叫黒域；同时，2.1.6 以后，包名也须修改。
 
 当前，默认名字为“白域”，包名为“nrevent”（参见英文）。
+
+sh /data/data/me.piebridge.nrevent/brevent.sh
