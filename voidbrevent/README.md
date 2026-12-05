@@ -1,0 +1,2 @@
+# VoidBrevent
+Implementação independente em Java, interface PT-BR, pacote próprio. Requer Shizuku autorizado e iniciado por depuração sem fio. Não incorpora o servidor proprietário do Brevent. O terminal executa shell via Shizuku, não implementa pareamento ADB independente. Ações manuais confirmadas; nenhum modo automático de encerramento. Compatibilidade Android 16 ainda não validada. Compilação: Gradle 8.11.1, JDK 17, SDK 36. 
